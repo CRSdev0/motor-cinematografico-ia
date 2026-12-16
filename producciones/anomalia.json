@@ -1,0 +1,343 @@
+{
+  "format": 1,
+  "base": "3898d1d1306b2efb441cf4a21d496b386ba0d20acc9c1c62a4b353e2ecc56b42",
+  "frames": 288,
+  "shots": [
+    {
+      "start": 0,
+      "pos": [
+        14,
+        -38,
+        23
+      ],
+      "endPos": [
+        7,
+        -31,
+        16
+      ],
+      "target": [
+        0,
+        4,
+        8
+      ],
+      "endTarget": [
+        0,
+        4,
+        8
+      ],
+      "fov": 67
+    },
+    {
+      "start": 42,
+      "pos": [
+        0.4,
+        -15,
+        2.1
+      ],
+      "endPos": [
+        0.7,
+        -16,
+        2.55
+      ],
+      "target": [
+        0,
+        -4,
+        1.7
+      ],
+      "endTarget": [
+        0,
+        -6,
+        1.5
+      ],
+      "fov": 79
+    },
+    {
+      "start": 84,
+      "target": "car-02",
+      "fov": 78,
+      "auto": {
+        "style": "orbit",
+        "angle": -18,
+        "arc": 27,
+        "elevation": 6,
+        "fill": 0.74
+      }
+    },
+    {
+      "start": 145,
+      "target": "car-03",
+      "fov": 67,
+      "auto": {
+        "style": "orbit",
+        "angle": 10,
+        "arc": -30,
+        "elevation": 12,
+        "fill": 0.55
+      }
+    },
+    {
+      "start": 195,
+      "pos": [
+        6,
+        -34,
+        17
+      ],
+      "endPos": [
+        14,
+        -39,
+        23
+      ],
+      "target": [
+        0,
+        6,
+        10
+      ],
+      "endTarget": [
+        0,
+        6,
+        10
+      ],
+      "fov": 66
+    }
+  ],
+  "changes": {
+    "car-02": {
+      "offset": {
+        "keys": [
+          [
+            0,
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            47,
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            72,
+            [
+              0,
+              0,
+              1.8
+            ]
+          ],
+          [
+            115,
+            [
+              0,
+              0,
+              4.4
+            ]
+          ],
+          [
+            150,
+            [
+              0,
+              0,
+              4.7
+            ]
+          ],
+          [
+            218,
+            [
+              0,
+              0,
+              8.8
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "create": {},
+  "environment": {},
+  "events": [
+    {
+      "name": "anomaly",
+      "seed": 35,
+      "at": 0,
+      "steps": [
+        {
+          "op": "blackout",
+          "delay": 0.9,
+          "duration": 0.65,
+          "intensity": 0.75,
+          "lights": [
+            {
+              "kind": "building",
+              "rgb": [
+                [
+                  37,
+                  79,
+                  104
+                ],
+                [
+                  28,
+                  60,
+                  89
+                ],
+                [
+                  34,
+                  71,
+                  97
+                ],
+                [
+                  25,
+                  52,
+                  84
+                ]
+              ],
+              "emit": [
+                255,
+                176,
+                78
+              ],
+              "fraction": 0.64
+            },
+            {
+              "kind": "building",
+              "rgb": [
+                [
+                  255,
+                  249,
+                  233
+                ]
+              ],
+              "emit": [
+                255,
+                219,
+                127
+              ],
+              "fraction": 1
+            },
+            {
+              "kind": "lamp",
+              "rgb": [
+                [
+                  205,
+                  177,
+                  118
+                ],
+                [
+                  164,
+                  141,
+                  105
+                ],
+                [
+                  165,
+                  143,
+                  106
+                ],
+                [
+                  208,
+                  179,
+                  119
+                ],
+                [
+                  249,
+                  215,
+                  131
+                ],
+                [
+                  248,
+                  214,
+                  131
+                ],
+                [
+                  255,
+                  229,
+                  136
+                ]
+              ],
+              "emit": [
+                255,
+                224,
+                122
+              ],
+              "fraction": 1
+            },
+            {
+              "kind": "car",
+              "rgb": [
+                [
+                  255,
+                  241,
+                  206
+                ]
+              ],
+              "emit": [
+                255,
+                238,
+                188
+              ],
+              "fraction": 1
+            }
+          ],
+          "targets": []
+        },
+        {
+          "op": "stampede",
+          "kind": "person",
+          "delay": 1.45,
+          "duration": 2.5,
+          "distance": 6.6,
+          "targets": [
+            "person-01",
+            "person-02",
+            "person-03",
+            "person-04",
+            "person-05",
+            "person-06",
+            "person-07",
+            "person-08",
+            "person-09",
+            "person-10",
+            "person-11",
+            "person-12",
+            "person-13",
+            "person-14"
+          ]
+        },
+        {
+          "op": "levitate",
+          "kind": "car",
+          "delay": 2.25,
+          "duration": 3.45,
+          "height": 7.5,
+          "tilt": 13,
+          "groundColors": [
+            [
+              57,
+              70,
+              84
+            ]
+          ],
+          "targets": [
+            "car-01",
+            "car-02",
+            "car-03",
+            "car-04",
+            "car-05",
+            "car-06"
+          ]
+        },
+        {
+          "op": "storm",
+          "delay": 6.45,
+          "duration": 1.6,
+          "intensity": 0.9,
+          "wind": 5,
+          "lightning": true,
+          "targets": []
+        }
+      ]
+    }
+  ]
+}

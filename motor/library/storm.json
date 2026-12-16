@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "description": "Oscurecer el cielo, generar lluvia y relámpagos.",
+  "steps": [
+    {
+      "op": "storm",
+      "duration": 1.4,
+      "intensity": 0.9,
+      "wind": 4,
+      "lightning": true
+    }
+  ]
+}

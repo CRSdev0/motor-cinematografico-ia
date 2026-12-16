@@ -1,0 +1,935 @@
+{
+  "format": 1,
+  "profile": "shorts",
+  "base": "3898d1d1306b2efb441cf4a21d496b386ba0d20acc9c1c62a4b353e2ecc56b42",
+  "frames": 144,
+  "shots": [
+    {
+      "start": 0,
+      "target": "torre",
+      "fov": 40.0,
+      "auto": {
+        "style": "orbit",
+        "angle": 28.0,
+        "elevation": 15.0,
+        "fill": 0.62,
+        "arc": -50.0
+      }
+    }
+  ],
+  "changes": {
+    "building-01": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-02": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-03": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-04": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-05": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-06": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-07": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-08": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-09": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-10": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-11": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-12": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-13": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-14": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-15": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-16": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-17": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-18": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-19": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-20": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-21": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-22": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-23": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-24": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-25": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-26": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-27": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-28": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-29": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-30": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-31": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-32": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-33": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-34": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-35": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-36": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-37": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-38": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-39": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-40": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-41": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-42": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "building-43": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      }
+    },
+    "torre": {
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ],
+          [
+            120,
+            "original"
+          ]
+        ]
+      },
+      "scale": {
+        "keys": [
+          [
+            0,
+            1
+          ],
+          [
+            72,
+            [
+              1.0,
+              1.0,
+              1.4
+            ]
+          ],
+          [
+            135,
+            [
+              1.0,
+              1.0,
+              1.0
+            ]
+          ]
+        ],
+        "ease": "smooth"
+      }
+    },
+    "globo": {
+      "scale": 1.6420360836527386,
+      "offset": {
+        "keys": [
+          [
+            0,
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            138,
+            [
+              0,
+              0,
+              19.0
+            ]
+          ]
+        ],
+        "ease": "smooth"
+      },
+      "alpha": {
+        "keys": [
+          [
+            0,
+            0.0
+          ],
+          [
+            39,
+            1.0
+          ]
+        ],
+        "ease": "out"
+      },
+      "material": {
+        "keys": [
+          [
+            0,
+            "original"
+          ],
+          [
+            48,
+            "prisma"
+          ]
+        ]
+      }
+    }
+  },
+  "create": {
+    "globo": {
+      "glb": "cdd7222d4c21c0105f094ca2ce6c4bb8cb5f50a33a918a5490aa8f979152c069",
+      "bounds": [
+        [
+          -0.9914448857307434,
+          -0.9914448857307434,
+          0.0
+        ],
+        [
+          0.9914448857307434,
+          0.9914448857307434,
+          3.0450000762939453
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "kind": "model",
+      "pos": [
+        1.0,
+        2.0,
+        7.0
+      ],
+      "tags": [
+        "vuelo"
+      ],
+      "emissive": true
+    }
+  },
+  "environment": {},
+  "materials": {
+    "prisma": {
+      "layers": [
+        {
+          "ramp": [
+            "10142E",
+            "613694",
+            "FA4978",
+            "FFD9A5"
+          ]
+        }
+      ]
+    }
+  }
+}

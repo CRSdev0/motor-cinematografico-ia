@@ -1,0 +1,12 @@
+{
+  "voice":"es-419",
+  "speed":175,
+  "preset":"tiktok",
+  "style":{"animation":"pop","size":66},
+  "cues":[
+    {"id":"llegada","text":"Mira ese auto.","caption":"MIRA ESE AUTO"},
+    {"id":"cielo","text":"El cielo se oscurece.","caption":"El cielo se oscurece."},
+    {"id":"vuelo","text":"¡Y la gravedad desaparece!","caption":"¡Y la gravedad desaparece!","style":{"color":"82FFEC","animation":"rise"}},
+    {"id":"pregunta","text":"¿Hasta dónde subirá?","style":{"animation":"fade","color":"FFE79B"}}
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "duration": null,
+  "follow": false,
+  "seed": 37,
+  "shape": "ring",
+  "radius": 3.0,
+  "extent": [
+    1,
+    1,
+    1
+  ],
+  "rate": 34.0,
+  "burst": 0,
+  "life": 3.0,
+  "direction": [
+    0,
+    0,
+    1
+  ],
+  "spread": 25,
+  "speed": 2.6,
+  "gravity": [
+    0,
+    0,
+    0
+  ],
+  "drag": 0,
+  "turbulence": 0.42,
+  "variation": 0.2,
+  "style": "star",
+  "size": [
+    0.14,
+    0.34,
+    0.07
+  ],
+  "alpha": [
+    0.0,
+    1.0,
+    1.0,
+    0.0
+  ],
+  "colors": [
+    "FFFDB0",
+    "45FFFF",
+    "C89CFF"
+  ],
+  "spin": 54.0,
+  "stretch": 3,
+  "emissive": true,
+  "limit": 500
+}

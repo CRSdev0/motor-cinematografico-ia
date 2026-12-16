@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "description": "Puerto del Sol · luces de emergencia, huida, coches flotantes y tormenta.",
+  "steps": [
+    {
+      "op": "blackout",
+      "delay": 0.9,
+      "duration": 0.65,
+      "intensity": 0.75,
+      "lights": [
+        {
+          "kind": "building",
+          "rgb": [
+            [
+              37,
+              79,
+              104
+            ],
+            [
+              28,
+              60,
+              89
+            ],
+            [
+              34,
+              71,
+              97
+            ],
+            [
+              25,
+              52,
+              84
+            ]
+          ],
+          "emit": [
+            255,
+            176,
+            78
+          ],
+          "fraction": 0.64
+        },
+        {
+          "kind": "building",
+          "rgb": [
+            [
+              255,
+              249,
+              233
+            ]
+          ],
+          "emit": [
+            255,
+            219,
+            127
+          ],
+          "fraction": 1
+        },
+        {
+          "kind": "lamp",
+          "rgb": [
+            [
+              205,
+              177,
+              118
+            ],
+            [
+              164,
+              141,
+              105
+            ],
+            [
+              165,
+              143,
+              106
+            ],
+            [
+              208,
+              179,
+              119
+            ],
+            [
+              249,
+              215,
+              131
+            ],
+            [
+              248,
+              214,
+              131
+            ],
+            [
+              255,
+              229,
+              136
+            ]
+          ],
+          "emit": [
+            255,
+            224,
+            122
+          ],
+          "fraction": 1
+        },
+        {
+          "kind": "car",
+          "rgb": [
+            [
+              255,
+              241,
+              206
+            ]
+          ],
+          "emit": [
+            255,
+            238,
+            188
+          ],
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "op": "stampede",
+      "kind": "person",
+      "delay": 1.45,
+      "duration": 2.5,
+      "distance": 6.6
+    },
+    {
+      "op": "levitate",
+      "kind": "car",
+      "delay": 2.25,
+      "duration": 3.45,
+      "height": 7.5,
+      "tilt": 13,
+      "groundColors": [
+        [
+          57,
+          70,
+          84
+        ]
+      ]
+    },
+    {
+      "op": "storm",
+      "delay": 6.45,
+      "duration": 1.6,
+      "intensity": 0.9,
+      "wind": 5,
+      "lightning": true
+    }
+  ]
+}

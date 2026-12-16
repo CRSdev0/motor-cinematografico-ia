@@ -1,0 +1,280 @@
+{
+  "format": 1,
+  "profile": "shorts",
+  "base": "3898d1d1306b2efb441cf4a21d496b386ba0d20acc9c1c62a4b353e2ecc56b42",
+  "frames": 168,
+  "shots": [
+    {
+      "start": 0,
+      "target": "fuente",
+      "fov": 43.0,
+      "auto": {
+        "style": "orbit",
+        "angle": 16.0,
+        "elevation": 10.0,
+        "fill": 0.72,
+        "arc": -28.0
+      },
+      "lens": {
+        "pos": {
+          "keys": [
+            [
+              0,
+              [
+                -2.7,
+                -12.6,
+                3.2
+              ]
+            ],
+            [
+              144,
+              [
+                -0.35,
+                -11.6,
+                3.1
+              ]
+            ]
+          ],
+          "ease": "smooth"
+        },
+        "aim": {
+          "keys": [
+            [
+              0,
+              [
+                0.0,
+                0.0,
+                5.8
+              ]
+            ],
+            [
+              144,
+              [
+                0.0,
+                0.0,
+                6.0
+              ]
+            ]
+          ],
+          "ease": "smooth"
+        },
+        "fov": {
+          "keys": [
+            [
+              0,
+              47.0
+            ],
+            [
+              144,
+              49.0
+            ]
+          ],
+          "ease": "smooth"
+        }
+      }
+    }
+  ],
+  "changes": {},
+  "create": {},
+  "environment": {
+    "sky": [
+      0.0784313725490196,
+      0.047058823529411764,
+      0.2196078431372549
+    ],
+    "lightColor": [
+      0.6627450980392157,
+      0.6274509803921569,
+      1.0
+    ],
+    "light": 0.53,
+    "horizon": [
+      0.596078431372549,
+      0.27058823529411763,
+      0.4823529411764706
+    ],
+    "sunSize": 6.0,
+    "sunColor": [
+      1.0,
+      0.9058823529411765,
+      0.7254901960784313
+    ],
+    "sunAzimuth": 20.0,
+    "sunElevation": 30.0
+  },
+  "emitters": {
+    "luces": {
+      "parent": "fuente",
+      "pos": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "seed": 37,
+      "shape": "ring",
+      "radius": 3.0,
+      "rate": 34.0,
+      "life": 3.0,
+      "speed": 2.6,
+      "turbulence": 0.42,
+      "style": "star",
+      "size": [
+        0.14,
+        0.34,
+        0.07
+      ],
+      "alpha": [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "colors": [
+        "FFFDB0",
+        "45FFFF",
+        "C89CFF"
+      ],
+      "spin": 54.0
+    },
+    "chorros": {
+      "rate": 64.0,
+      "life": 1.5,
+      "speed": 6.2,
+      "spread": 23.0,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ],
+      "variation": 0.09,
+      "style": "streak",
+      "size": [
+        0.065,
+        0.03
+      ],
+      "colors": [
+        "8FFFE9",
+        "46DDFF",
+        "7459FF"
+      ],
+      "alpha": [
+        0.9,
+        0.72,
+        0
+      ],
+      "parent": "fuente",
+      "pos": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "seed": 10
+    },
+    "flash": {
+      "rate": 0,
+      "burst": 110,
+      "life": 2.1,
+      "speed": 4.0,
+      "variation": 0.45,
+      "spread": 145,
+      "gravity": [
+        0.0,
+        0.0,
+        -3.0
+      ],
+      "style": "streak",
+      "size": [
+        0.06,
+        0.02
+      ],
+      "stretch": 6,
+      "colors": [
+        "FFF49A",
+        "FFB95B",
+        "F35572"
+      ],
+      "alpha": [
+        1,
+        1,
+        0
+      ],
+      "start": 72,
+      "pos": [
+        0.0,
+        0.0,
+        10.2
+      ],
+      "seed": 81
+    },
+    "brillo": {
+      "start": 72,
+      "pos": [
+        0.0,
+        0.0,
+        10.2
+      ],
+      "seed": 94,
+      "shape": "sphere",
+      "radius": 0.6,
+      "rate": 0.0,
+      "burst": 60,
+      "life": 2.8,
+      "spread": 180.0,
+      "speed": 3.0,
+      "gravity": [
+        0.0,
+        0.0,
+        -1.2
+      ],
+      "turbulence": 0.2,
+      "style": "star",
+      "size": [
+        0.34,
+        0.16,
+        0.01
+      ],
+      "alpha": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "colors": [
+        "FFEF76",
+        "FF7060",
+        "FF87CE"
+      ]
+    }
+  },
+  "lights": {
+    "torre": {
+      "parent": "torre",
+      "pos": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "color": [
+        1.0,
+        0.6274509803921569,
+        0.34509803921568627
+      ],
+      "intensity": 0.85,
+      "radius": 16.0
+    },
+    "agua": {
+      "parent": "fuente",
+      "pos": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "color": [
+        0.2823529411764706,
+        1.0,
+        0.8901960784313725
+      ],
+      "intensity": 0.6,
+      "radius": 10.0
+    }
+  }
+}

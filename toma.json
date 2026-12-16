@@ -1,0 +1,26 @@
+{
+  "backend": "TinyGraphicsStateGuardian",
+  "panda": "1.10.16",
+  "affinity": [
+    0,
+    2
+  ],
+  "internal": [
+    1920,
+    1080
+  ],
+  "video": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "12.000000",
+    "nb_read_frames": "288"
+  },
+  "bytes": 11312461,
+  "draw_read_s": 9.590410199973121,
+  "median_frame_ms": 32.69604999877629,
+  "p95_frame_ms": 41.68040000149631,
+  "draw_encode_s": 9.987027399998624,
+  "verify_s": 1.057313500001328
+}

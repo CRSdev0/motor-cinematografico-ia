@@ -1,0 +1,204 @@
+{
+  "format": 1,
+  "profile": "landscape",
+  "base": "3898d1d1306b2efb441cf4a21d496b386ba0d20acc9c1c62a4b353e2ecc56b42",
+  "frames": 96,
+  "shots": [
+    {
+      "start": 0,
+      "target": "flexion",
+      "fov": 55.0,
+      "auto": {
+        "style": "orbit",
+        "angle": 0.0,
+        "elevation": 6.0,
+        "fill": 0.62,
+        "arc": 30.0
+      },
+      "set": "escena",
+      "include": [
+        "morph"
+      ]
+    }
+  ],
+  "changes": {
+    "flexion": {
+      "scale": 2.0,
+      "clip": "saludar",
+      "clipSpeed": 1.0,
+      "clipLoop": "repeat"
+    },
+    "morph": {
+      "scale": 2.0,
+      "clip": "crecer",
+      "clipSpeed": 1.2,
+      "clipLoop": "pingpong"
+    }
+  },
+  "create": {},
+  "environment": {},
+  "sets": {
+    "escena": {
+      "entities": {
+        "escena-piso": {
+          "kind": "diagram",
+          "pos": [
+            0,
+            0,
+            -0.1
+          ],
+          "box": [
+            10,
+            10,
+            0.1
+          ],
+          "color": [
+            0.09,
+            0.1,
+            0.14
+          ]
+        },
+        "escena-fondo": {
+          "kind": "diagram",
+          "pos": [
+            0,
+            4,
+            0
+          ],
+          "box": [
+            16,
+            0.4,
+            9
+          ],
+          "color": [
+            0.025,
+            0.035,
+            0.07
+          ]
+        },
+        "flexion": {
+          "glb": "cce58794a8f758f4a9056afab3cda6ebcd0853d6948e89dbded138f3d502442b",
+          "bounds": [
+            [
+              -0.5,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.0,
+              1.0
+            ]
+          ],
+          "pivot": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "kind": "model",
+          "pos": [
+            -1.8,
+            0.0,
+            0.0
+          ]
+        },
+        "morph": {
+          "glb": "da43fa89bc81c2a9a644e2f2d8e6faf6df12460cb0fc1e3d1179fc86b5dced69",
+          "bounds": [
+            [
+              -0.5,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.0,
+              1.0
+            ]
+          ],
+          "pivot": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "kind": "model",
+          "pos": [
+            1.8,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "environment": {
+        "sky": [
+          0.012,
+          0.018,
+          0.04
+        ],
+        "horizon": [
+          0.03,
+          0.05,
+          0.12
+        ],
+        "light": 1.0,
+        "lightColor": [
+          0.86,
+          0.92,
+          1.0
+        ]
+      }
+    }
+  },
+  "emitters": {
+    "escombros": {
+      "shape": "box",
+      "extent": [
+        0.8,
+        0.8,
+        0.4
+      ],
+      "rate": 28.0,
+      "burst": 18,
+      "life": 2.2,
+      "speed": 3,
+      "spread": 55,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ],
+      "drag": 0.15,
+      "turbulence": 0,
+      "style": "quad",
+      "size": [
+        0.14,
+        0.05
+      ],
+      "spin": 260,
+      "colors": [
+        "C9B8A6",
+        "8A7A6E",
+        "4B4448"
+      ],
+      "alpha": [
+        1,
+        1,
+        0.8
+      ],
+      "emissive": false,
+      "collide": 0.0,
+      "bounce": 0.35,
+      "friction": 0.72,
+      "start": 0,
+      "duration": 1.5,
+      "pos": [
+        0.0,
+        0.0,
+        3.2
+      ],
+      "seed": 5,
+      "limit": 120
+    }
+  },
+  "particleBudget": 220
+}

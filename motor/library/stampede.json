@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "description": "Hacer que los habitantes huyan del centro del grupo.",
+  "steps": [
+    {
+      "op": "stampede",
+      "kind": "person",
+      "duration": 3,
+      "distance": 10
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "format":"cine.recipe/1",
+  "name":"estela",
+  "description":"Rastro de estrellas en una entidad en movimiento. Posición relativa en metros, tasa por segundo y vida en segundos.",
+  "params":{"objetivo":null,"pos":[0,0,1],"tasa":40,"vida":1.2,"color":"FC59AC","semilla":17},
+  "parts":{"emitters":{"rastro":{
+    "parent":{"$":"objetivo"},"pos":{"$":"pos"},"rate":{"$":"tasa"},"seed":{"$":"semilla"},
+    "style":"star","spread":80,"speed":0.65,"life":{"$":"vida"},"size":[0.2,0.1,0.01],
+    "colors":["FFF9AB",{"$":"color"}],"alpha":[1,0.9,0],"follow":false
+  }}}
+}

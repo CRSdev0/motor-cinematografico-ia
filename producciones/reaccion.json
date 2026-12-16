@@ -1,0 +1,283 @@
+{
+  "format": 1,
+  "profile": "shorts",
+  "base": "3898d1d1306b2efb441cf4a21d496b386ba0d20acc9c1c62a4b353e2ecc56b42",
+  "frames": 180,
+  "shots": [
+    {
+      "start": 0,
+      "target": "car-02",
+      "fov": 84.0,
+      "auto": {
+        "style": "orbit",
+        "angle": -18.0,
+        "elevation": 8.0,
+        "fill": 0.64,
+        "arc": 36.0
+      }
+    }
+  ],
+  "changes": {
+    "car-02": {
+      "sourceFrame": {
+        "keys": [
+          [
+            0,
+            64.0
+          ],
+          [
+            179,
+            243.0
+          ]
+        ]
+      }
+    },
+    "car-01": {
+      "visible": false
+    }
+  },
+  "create": {},
+  "environment": {
+    "sky": [
+      0.5098039215686274,
+      0.32941176470588235,
+      0.6784313725490196
+    ],
+    "lightColor": [
+      1.0,
+      0.8980392156862745,
+      0.8
+    ],
+    "light": 1.0,
+    "horizon": [
+      1.0,
+      0.7450980392156863,
+      0.5803921568627451
+    ]
+  },
+  "lights": {
+    "aura": {
+      "parent": "car-02",
+      "pos": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color": [
+        0.4627450980392157,
+        0.9764705882352941,
+        1.0
+      ],
+      "intensity": 0.0,
+      "radius": 9.0
+    },
+    "torre": {
+      "parent": "torre",
+      "pos": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "color": [
+        1.0,
+        0.615686274509804,
+        0.403921568627451
+      ],
+      "intensity": 0.62,
+      "radius": 14.0
+    }
+  },
+  "rules": {
+    "llegada": {
+      "when": {
+        "near": [
+          "car-02",
+          "fuente",
+          10.35
+        ]
+      },
+      "steps": [
+        {
+          "id": "car-02",
+          "stop": true
+        },
+        {
+          "env": {
+            "light": 0.39,
+            "lightColor": [
+              0.52,
+              0.62,
+              1
+            ],
+            "sky": [
+              0.025,
+              0.012,
+              0.1
+            ],
+            "horizon": [
+              0.36,
+              0.11,
+              0.42
+            ]
+          },
+          "duration": 1
+        },
+        {
+          "kind": "lamp",
+          "set": {
+            "emissive": true
+          },
+          "at": 0,
+          "stagger": 0.09,
+          "jitter": 0.035
+        },
+        {
+          "light": "aura",
+          "values": {
+            "intensity": 1.45
+          },
+          "at": 0,
+          "duration": 0.8
+        }
+      ]
+    },
+    "ascenso": {
+      "when": {
+        "after": "llegada"
+      },
+      "steps": [
+        {
+          "id": "car-02",
+          "move": [
+            0,
+            0,
+            5.8
+          ],
+          "duration": 2.1
+        },
+        {
+          "id": "car-02",
+          "set": {
+            "roll": -12,
+            "heading": 151
+          },
+          "duration": 2,
+          "at": 0
+        },
+        {
+          "at": 0,
+          "emit": {
+            "parent": "car-02",
+            "shape": "ring",
+            "radius": 2,
+            "pos": [
+              0,
+              0,
+              0.05
+            ],
+            "style": "star",
+            "colors": [
+              "FFFFD2",
+              "57FFF4",
+              "8C46FF"
+            ],
+            "size": [
+              0.15,
+              0.21,
+              0.01
+            ],
+            "alpha": [
+              0,
+              1,
+              0
+            ],
+            "life": 1.4,
+            "rate": 58,
+            "speed": 1.2,
+            "gravity": [
+              0,
+              0,
+              -3
+            ],
+            "duration": 2.4,
+            "seed": 19
+          }
+        }
+      ]
+    },
+    "destello": {
+      "when": {
+        "state": [
+          "car-02",
+          "z",
+          ">=",
+          5.7
+        ]
+      },
+      "steps": [
+        {
+          "emit": {
+            "preset": "sparks",
+            "parent": "car-02",
+            "pos": [
+              0,
+              0,
+              1
+            ],
+            "colors": [
+              "FFFDBB",
+              "FB87AB",
+              "9D4CFF"
+            ],
+            "seed": 35,
+            "burst": 105,
+            "life": 1.7,
+            "gravity": [
+              0,
+              0,
+              -4
+            ]
+          }
+        },
+        {
+          "env": {
+            "flash": 0.55
+          },
+          "duration": 0.12
+        },
+        {
+          "env": {
+            "flash": 0
+          },
+          "duration": 0.45
+        }
+      ]
+    },
+    "flotar": {
+      "when": {
+        "after": "ascenso"
+      },
+      "repeat": 2,
+      "steps": [
+        {
+          "id": "car-02",
+          "move": [
+            0,
+            0,
+            0.38
+          ],
+          "duration": 0.6
+        },
+        {
+          "id": "car-02",
+          "move": [
+            0,
+            0,
+            -0.38
+          ],
+          "duration": 0.6
+        }
+      ]
+    }
+  }
+}

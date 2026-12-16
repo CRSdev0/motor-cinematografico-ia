@@ -1,0 +1,34 @@
+{
+  "llegada": {
+    "when": {"near": ["car-02", "fuente", 10.35]},
+    "steps": [
+      {"id": "car-02", "stop": true},
+      {"env": {"light": 0.39, "lightColor": [0.52, 0.62, 1], "sky": [0.025, 0.012, 0.1], "horizon": [0.36, 0.11, 0.42]}, "duration": 1},
+      {"kind": "lamp", "set": {"emissive": true}, "at": 0, "stagger": 0.09, "jitter": 0.035},
+      {"light": "aura", "values": {"intensity": 1.45}, "at": 0, "duration": 0.8}
+    ]
+  },
+  "ascenso": {
+    "when": {"after": "llegada"},
+    "steps": [
+      {"id": "car-02", "move": [0,0,5.8], "duration": 2.1},
+      {"id": "car-02", "set": {"roll": -12, "heading": 151}, "duration": 2, "at": 0},
+      {"at": 0, "emit": {"parent": "car-02", "shape": "ring", "radius": 2, "pos": [0,0,0.05], "style": "star", "colors": ["FFFFD2","57FFF4","8C46FF"], "size": [0.15,0.21,0.01], "alpha": [0,1,0], "life": 1.4, "rate": 58, "speed": 1.2, "gravity": [0,0,-3], "duration": 2.4, "seed": 19}}
+    ]
+  },
+  "destello": {
+    "when": {"state": ["car-02","z",">=",5.7]},
+    "steps": [
+      {"emit": {"preset": "sparks", "parent":"car-02", "pos":[0,0,1], "colors":["FFFDBB","FB87AB","9D4CFF"], "seed":35, "burst":105, "life":1.7, "gravity":[0,0,-4]}},
+      {"env": {"flash": 0.55}, "duration": 0.12},
+      {"env": {"flash": 0}, "duration": 0.45}
+    ]
+  },
+  "flotar": {
+    "when": {"after": "ascenso"}, "repeat": 2,
+    "steps": [
+      {"id":"car-02","move":[0,0,0.38],"duration":0.6},
+      {"id":"car-02","move":[0,0,-0.38],"duration":0.6}
+    ]
+  }
+}

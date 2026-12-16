@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "description": "Elevar vehículos con un balanceo suave.",
+  "steps": [
+    {
+      "op": "levitate",
+      "kind": "car",
+      "duration": 2.8,
+      "height": 5,
+      "tilt": 12
+    }
+  ]
+}

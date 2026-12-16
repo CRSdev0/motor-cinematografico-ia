@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.deps/
+.venv/
+.env*
+offline/*
+!offline/COMPONENTES.json
+entregas/
+salidas/
+*.mp4
+*.jpg
+*.png
+*.log
+producciones/ajuste.qa.json
+producciones/primer-analisis.json

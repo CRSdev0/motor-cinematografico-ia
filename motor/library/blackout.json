@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "description": "Apagar la luz solar y llevar el cielo a la noche.",
+  "steps": [
+    {
+      "op": "blackout",
+      "duration": 0.45,
+      "intensity": 1
+    }
+  ]
+}

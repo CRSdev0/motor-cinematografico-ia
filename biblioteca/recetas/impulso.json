@@ -1,0 +1,26 @@
+{
+  "format": "cine.recipe/1",
+  "name": "impulso",
+  "description": "Detiene y eleva una entidad raíz. Altura en metros, duración en segundos e inicio en cuadros, marcador o segundos con s.",
+  "params": {"objetivo":null,"altura":4,"duracion":1.5,"inicio":0,"color":"5FFFE6"},
+  "parts": {
+    "rules": {
+      "subir": {
+        "when":{"at":{"$":"inicio"}},
+        "steps":[
+          {"id":{"$":"objetivo"},"stop":true},
+          {"id":{"$":"objetivo"},"delay":0.05,"move":[0,0,{"$":"altura"}],"duration":{"$":"duracion"},"ease":"out"},
+          {"at":0,"emit":{"parent":{"$":"objetivo"},"shape":"ring","radius":1,"rate":45,"life":1,"speed":2,"duration":{"$":"duracion"},"colors":["FFFFFF",{"$":"color"}],"style":"star","seed":36}}
+        ]
+      },
+      "pulso": {
+        "when":{"after":"subir"},
+        "steps":[
+          {"light":"halo","values":{"intensity":1.7},"duration":0.12},
+          {"light":"halo","values":{"intensity":0},"duration":0.6}
+        ]
+      }
+    },
+    "lights":{"halo":{"parent":{"$":"objetivo"},"pos":[0,0,1],"color":[0.45,0.93,1],"intensity":0,"radius":8}}
+  }
+}

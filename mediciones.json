@@ -1,0 +1,101 @@
+[
+  {
+    "backend": "TinyGraphicsStateGuardian",
+    "panda": "1.10.16",
+    "affinity": [
+      0,
+      2
+    ],
+    "internal": [
+      1920,
+      1080
+    ],
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_read_frames": "288"
+    },
+    "bytes": 11312461,
+    "draw_read_s": 10.587613300009252,
+    "median_frame_ms": 35.1376500002516,
+    "p95_frame_ms": 48.8993000035407,
+    "draw_encode_s": 11.004108000000997,
+    "verify_s": 1.2995133000003989,
+    "total_s": 12.953320599997824,
+    "peak_commit_MiB": 272.265625,
+    "peak_rss_sum_MiB": 257.59765625,
+    "cpu_seconds": 18.671875,
+    "cpu_percent_2": 72.07370054595552,
+    "processes": 3,
+    "limit_GiB": 7.799999237060547
+  },
+  {
+    "backend": "TinyGraphicsStateGuardian",
+    "panda": "1.10.16",
+    "affinity": [
+      0,
+      2
+    ],
+    "internal": [
+      1920,
+      1080
+    ],
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_read_frames": "288"
+    },
+    "bytes": 11312461,
+    "draw_read_s": 10.895752900018124,
+    "median_frame_ms": 36.8883499995718,
+    "p95_frame_ms": 50.08350000207429,
+    "draw_encode_s": 11.345401999999012,
+    "verify_s": 1.0853953000005276,
+    "total_s": 13.163336900001013,
+    "peak_commit_MiB": 275.0234375,
+    "peak_rss_sum_MiB": 265.69140625,
+    "cpu_seconds": 18.890625,
+    "cpu_percent_2": 71.75469694161875,
+    "processes": 3,
+    "limit_GiB": 7.799999237060547
+  },
+  {
+    "backend": "TinyGraphicsStateGuardian",
+    "panda": "1.10.16",
+    "affinity": [
+      0,
+      2
+    ],
+    "internal": [
+      1920,
+      1080
+    ],
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_read_frames": "288"
+    },
+    "bytes": 11312461,
+    "draw_read_s": 9.590410199973121,
+    "median_frame_ms": 32.69604999877629,
+    "p95_frame_ms": 41.68040000149631,
+    "draw_encode_s": 9.987027399998624,
+    "verify_s": 1.057313500001328,
+    "total_s": 11.745434000000387,
+    "peak_commit_MiB": 272.07421875,
+    "peak_rss_sum_MiB": 260.84765625,
+    "cpu_seconds": 17.90625,
+    "cpu_percent_2": 76.2264297768793,
+    "processes": 3,
+    "limit_GiB": 7.799999237060547
+  }
+]
